@@ -20,3 +20,6 @@ Along with functional requirements, any code that is read and maintained by huma
 2. [Mark private attributes and methods of classes with a leading `_`](https://docs.python.org/3/tutorial/classes.html#private-variables), e.g. `obj._selfpath` or `obj._reset()`.
 3. If a feature of your code (or ours) isn't yet implemented, please place a `# TO-DO <explanation>` comment near its possible future location in the source code.
 4. Other small but conventional rules apply too: right spacing between operators and operands, parentheses, etc.
+
+## Expanding the Contribution Guidelines
+Keep it succinct. Developers might not have the time to fully peruse digital scrolls and the time required to read them might affect how much of the contribution guidelines is followed.
