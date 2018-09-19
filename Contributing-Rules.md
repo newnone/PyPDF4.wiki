@@ -1,4 +1,4 @@
-# Contribution Rules
+# Contributing Rules
 
 This document specifies the official list of contribution rules that every contributor to the repository is expected to maintain. These are *have to*, not *is encouraged to* instructions.
 
